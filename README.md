@@ -1,1 +1,1 @@
-# chinocs.github.io
+# github.io
